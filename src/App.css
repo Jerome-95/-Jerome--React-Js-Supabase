@@ -1,0 +1,160 @@
+:root {
+  --primary-color: #3b82f6;
+  --secondary-color: #10b981;
+  --delete-color: #ef4444;
+  --text-color: #1f2937;
+  --bg-color: #f8fafc;
+  --card-bg: #ffffff;
+  --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.App {
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.App > input[type="text"],
+.App > button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.App > input[type="text"] {
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.App > input[type="text"]:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.App > button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: white;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.App > button:hover {
+  background-color: #2563eb;
+  transform: translateY(-1px);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+li {
+  background-color: var(--card-bg);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+li h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-color);
+}
+
+li p {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0.5rem 0 1rem 0;
+  white-space: pre-wrap;
+}
+
+li {
+  display: flex;
+  flex-direction: column;
+}
+
+li .button-group {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+li button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex-grow: 1;
+  margin-right: 0.5rem;
+}
+
+li button:nth-of-type(1) {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+li button:nth-of-type(1):hover {
+  background-color: #059669;
+}
+
+li button:nth-of-type(2) {
+  background-color: var(--delete-color);
+  color: white;
+}
+
+li button:nth-of-type(2):hover {
+  background-color: #b91c1c;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  li {
+    padding: 1rem;
+  }
+  
+  li button {
+    width: 100%;
+    margin-right: 0;
+    margin-top: 0.5rem;
+  }
+}
